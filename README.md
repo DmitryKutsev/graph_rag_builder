@@ -1,2 +1,2 @@
 # graph_rag_builder
-Playing with graphs
+This project is for exploring how to build graphs with GenAI and different tools.
